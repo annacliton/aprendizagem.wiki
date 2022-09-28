@@ -1,0 +1,2 @@
+Welcome to the aprendizagem wiki!
+    Na matéria de Pensamento Computacional, aprendi a habilidade de mobilizar os conhecimentos para solucionar os problemas com eficiência a partir do uso da tecnologia. Aprendi a dominar os fundamentos da computação, explorá-los de forma crítica, criativa e estratégica.
